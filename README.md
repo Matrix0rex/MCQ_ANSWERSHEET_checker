@@ -39,7 +39,7 @@ MCQ-AnswerSheet-Checker/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/singla-nitin/MCQ-AnswerSheet-Checker.git
+git clone https://github.com/Matrix0rex/MCQ_ANSWERSHEET_checker.git
 cd MCQ-AnswerSheet-Checker
 ```
 
